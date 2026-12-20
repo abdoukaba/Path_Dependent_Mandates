@@ -1,0 +1,5 @@
+CSind  diff -0.013 bp  boot se 0.030  CI [-0.079, 0.040]  p 0.7240  holm 0.7240
+LR     diff -0.273 bp  boot se 0.092  CI [-0.459, -0.095]  p 0.0010  holm 0.0040
+SM     diff -0.204 bp  boot se 0.091  CI [-0.385, -0.033]  p 0.0150  holm 0.0300
+FD     diff -0.222 bp  boot se 0.072  CI [-0.377, -0.094]  p 0.0000  holm 0.0000
+SPSA   diff -0.304 bp  boot se 0.107  CI [-0.526, -0.105]  p 0.0010  holm 0.0040

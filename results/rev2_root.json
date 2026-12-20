@@ -1,0 +1,11 @@
+{
+ "us_per_path": {
+  "dinkelbach": 11.646796000036375,
+  "bisection": 92.25923299999295
+ },
+ "ratio": 7.921426029931735,
+ "max_abs_diff": 4.546807375049866e-11,
+ "dinkelbach_mean_iters": 2.340333333333333,
+ "bisection_evals": 40,
+ "seed": 20262201
+}

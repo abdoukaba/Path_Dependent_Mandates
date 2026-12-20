@@ -1,0 +1,8 @@
+main estimates done 435s
+a_plus {'theta0': np.float64(-1.0393797863963108), 'growth': np.float64(0.02569295732325662), 'risk': np.float64(0.10500001043282751)} 1101s
+a_minus {'theta0': np.float64(-1.0760658136781152), 'growth': np.float64(0.025288968663827013), 'risk': np.float64(0.09500001702865628)} 1819s
+d_plus {'theta0': np.float64(-1.0167572298210767), 'growth': np.float64(0.025941829940081686), 'risk': np.float64(0.10000000000020853)} 2726s
+d_minus {'theta0': np.float64(-1.099065706291545), 'growth': np.float64(0.025035598167326447), 'risk': np.float64(0.10000000000053393)} 3605s
+r_plus {'theta0': np.float64(-1.0563978600069173), 'growth': np.float64(0.025508914644928708), 'risk': np.float64(0.10000002587054853)} 4014s
+r_minus {'theta0': np.float64(-1.0584408092047373), 'growth': np.float64(0.025479784030566728), 'risk': np.float64(0.1000000000030732)} 4645s
+center {'theta0': np.float64(-1.057464042059613), 'growth': np.float64(0.025493855218446392), 'risk': np.float64(0.10000000000040254)} 5263s

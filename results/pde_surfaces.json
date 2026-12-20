@@ -1,0 +1,22 @@
+{
+ "theta": -0.3,
+ "variance": 0.04,
+ "market_price_parameter": 2.0,
+ "threshold": 0.1,
+ "horizon": 1.0,
+ "coarse_nx": 240,
+ "coarse_nt": 2400,
+ "fine_nx": 480,
+ "fine_nt": 9600,
+ "rannacher_steps": 2,
+ "max_surface_refinement_error": 0.11181654005614272,
+ "max_refinement_error_tau_ge_001": 0.0003535166168620041,
+ "max_refinement_error_tau_ge_005": 1.5014191936835175e-05,
+ "max_refinement_error_at_T": 8.290388686660322e-08,
+ "terminal_risk": 0.8717827143007372,
+ "terminal_risk_fine": 0.8717826313968503,
+ "gradient_step": 0.001,
+ "terminal_gradient": 0.6391427216457801,
+ "max_gradient": 0.9836238609864933,
+ "scope": "constant exposure, no costs, reflected drawdown; numerical diagnostic"
+}

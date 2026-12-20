@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or its recorded results, please cite it as below."
+type: software
+title: "Conditional-smoothing gradients for path-dependent portfolio mandates"
+version: "1.6.1"
+date-released: "2026-12-19"
+license: MIT
+doi: "10.5281/zenodo.25435053"
+repository-code: "https://github.com/abdoukaba/Path_Dependent_Mandates"
+authors:
+  - family-names: "Kaba"
+    given-names: "Abdou"
+    affiliation: "Department of Economics, University of San Francisco"
+    email: "amkaba@usfca.edu"
+    orcid: "https://orcid.org/0009-0002-4919-9201"
+keywords:
+  - Monte Carlo sensitivities
+  - conditional smoothing
+  - maximum drawdown
+  - path-dependent risk constraints
+  - Heston model
+  - risk-constrained portfolio learning
+preferred-citation:
+  type: unpublished
+  title: "Sensitivities of Path-Dependent Portfolio Mandates under Correlated Stochastic Volatility"
+  authors:
+    - family-names: "Kaba"
+      given-names: "Abdou"
+      orcid: "https://orcid.org/0009-0002-4919-9201"
+  year: 2026
+  notes: "Working paper"

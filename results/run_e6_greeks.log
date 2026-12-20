@@ -1,0 +1,7 @@
+greek samples 69s
+a_plus {'theta0': np.float64(-1.148129095944515), 'growth': np.float64(0.024703902681925113), 'risk': np.float64(0.10500002943757827)} 271s
+a_minus {'theta0': np.float64(-1.1786674191557611), 'growth': np.float64(0.0243644787712694), 'risk': np.float64(0.09500001956962818)} 479s
+d_plus {'theta0': np.float64(-1.140798807828312), 'growth': np.float64(0.024785458944423275), 'risk': np.float64(0.10000013208125276)} 662s
+d_minus {'theta0': np.float64(-1.1877556776222893), 'growth': np.float64(0.02426359468002586), 'risk': np.float64(0.10000011065945451)} 796s
+x_plus {'theta0': np.float64(-1.1363485493281456), 'growth': np.float64(0.024834984827633903), 'risk': np.float64(0.10000023856658585)} 931s
+x_minus {'theta0': np.float64(-1.1961433796491037), 'growth': np.float64(0.024170548743200196), 'risk': np.float64(0.10000000000051783)} 1112s

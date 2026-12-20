@@ -1,0 +1,7 @@
+CS      growth 288.60 (3.92) bp  diff +0.000  se eval 0.000 train 0.000 sum 0.000 crossed 0.0000  p_holm None
+CSind   growth 288.58 (3.92) bp  diff -0.013  se eval 0.013 train 0.024 sum 0.027 crossed 0.0229  p_holm 0.5763596208253892
+LR      growth 288.32 (3.92) bp  diff -0.273  se eval 0.080 train 0.044 sum 0.092 crossed 0.0889  p_holm 0.008515488423128499
+SM      growth 288.39 (3.92) bp  diff -0.204  se eval 0.083 train 0.033 sum 0.089 crossed 0.0879  p_holm 0.04124531748109297
+FD      growth 288.37 (3.92) bp  diff -0.222  se eval 0.057 train 0.045 sum 0.072 crossed 0.0694  p_holm 0.0068911878392144445
+SPSA    growth 288.29 (3.92) bp  diff -0.304  se eval 0.087 train 0.060 sum 0.106 crossed 0.1027  p_holm 0.009168226583942434
+oracle  growth 288.66 (3.91) bp  diff +0.060  se eval 0.017 train 0.014 sum 0.022 crossed 0.0187  p_holm None
