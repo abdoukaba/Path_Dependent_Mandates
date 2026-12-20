@@ -5,7 +5,7 @@ title: "Conditional-smoothing gradients for path-dependent portfolio mandates"
 version: "1.6.1"
 date-released: "2026-12-19"
 license: MIT
-doi: "10.5281/zenodo.25435053"
+doi: "10.5281/zenodo.25437541"
 repository-code: "https://github.com/abdoukaba/Path_Dependent_Mandates"
 authors:
   - family-names: "Kaba"
