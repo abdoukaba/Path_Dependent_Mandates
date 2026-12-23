@@ -1,7 +1,7 @@
 {
   "title": "Conditional-smoothing gradients for path-dependent portfolio mandates",
   "upload_type": "software",
-  "version": "1.6.1",
+  "version": "1.6.2",
   "description": "<p>Python code and recorded results for the paper <em>Sensitivities of Path-Dependent Portfolio Mandates under Correlated Stochastic Volatility</em> (Abdou Kaba, 2026).</p><p>The code estimates the gradient of breach probabilities of path-dependent mandates (maximum drawdown, floors, rolling and calendar loss limits, and combinations of them) with respect to the parameters of a portfolio policy, when returns are correlated with a Heston variance factor. Its main estimator, conditional smoothing, integrates out one Gaussian direction of the return noise, so that the breach event becomes a half-line whose endpoint is a fractional maximum computed exactly by a Dinkelbach iteration. The archive contains the library, the experiment scripts, consistency checks, independent recomputations and the recorded outputs of every experiment.</p>",
   "creators": [
     {

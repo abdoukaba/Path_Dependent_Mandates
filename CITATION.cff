@@ -2,10 +2,9 @@ cff-version: 1.2.0
 message: "If you use this software or its recorded results, please cite it as below."
 type: software
 title: "Conditional-smoothing gradients for path-dependent portfolio mandates"
-version: "1.6.1"
-date-released: "2026-12-19"
+version: "1.6.2"
+date-released: "2026-12-22"
 license: MIT
-doi: "10.5281/zenodo.25437541"
 repository-code: "https://github.com/abdoukaba/Path_Dependent_Mandates"
 authors:
   - family-names: "Kaba"

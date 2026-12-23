@@ -157,7 +157,7 @@ If you use the code or the recorded results, please cite both the software and t
 @software{Kaba2026MandatesCode,
   author    = {Kaba, Abdou},
   title     = {Conditional-smoothing gradients for path-dependent portfolio mandates},
-  version   = {1.6.1},
+  version   = {1.6.2},
   year      = {2026},
   url       = {https://github.com/abdoukaba/Path_Dependent_Mandates}
 }
